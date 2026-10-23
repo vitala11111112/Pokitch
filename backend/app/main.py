@@ -19,3 +19,4 @@ def health_check():
         "status": "ok",
         "server": "running"
     }
+
